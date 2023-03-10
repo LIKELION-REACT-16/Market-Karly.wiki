@@ -1,16 +1,26 @@
-<h1><a href="https://github.com/LIKELION-REACT-16/Market-Karly-React/wiki">💜Home</a></h1>
-<h2>👩‍💻 Scrum</h2>
-  <details>
-    <summary>
-      🚩 Daily Scrum
-    </summary>
-    <ul>
-      <li><a href="https://github.com/LIKELION-REACT-16/Market-Karly-React/wiki/%F0%9F%9A%A9-22.03.08_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">22.03.08_데일리스크럼</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>
-      🏃‍♀️ Sprint
-    </summary>
-  </details>
+# [Home](https://github.com/LIKELION-REACT-16/Market-Karly-React/wiki)
 
+## Progress
+
+<details>
+  <summary>🗣 데일리 스크럼</summary>
+
+- [2023년 3월 8일 수요일]("https://github.com/LIKELION-REACT-16/Market-Karly-React/wiki/%F0%9F%9A%A9-22.03.08_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC")
+- [2023년 3월 10일 금요일](/)
+
+</details>
+
+<details>
+  <summary>🙋‍♂️ 주간 스프린트 회의</summary>
+
+- [Sprint#1](/)
+- [Sprint#2](/)
+- [Sprint#3](/)
+
+</details>
+
+## Ground Rule
+
+- [Product Backlog](https://github.com/orgs/LIKELION-REACT-16/projects/1)
+- [Commit Convention](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Coding Convention](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
