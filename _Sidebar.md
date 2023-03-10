@@ -23,5 +23,5 @@
 ## Ground Rule
 
 - [Product Backlog](https://github.com/orgs/LIKELION-REACT-16/projects/1)
-- [Commit Convention](/)
-- [Coding Convention](/)
+- [Commit Convention](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/Coding-Convention)
+- [Coding Convention](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/Commit-Convention)
