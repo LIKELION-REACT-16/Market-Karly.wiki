@@ -10,7 +10,39 @@
 |![노지원의 프로필 사진](https://avatars.githubusercontent.com/u/50227723?v=4)|![변진상의 프로필 사진](https://avatars.githubusercontent.com/u/54176384?v=4)|![신정명의 프로필 사진](https://avatars.githubusercontent.com/u/101976106?v=4)|![신정민의 프로필 사진](https://avatars.githubusercontent.com/u/83333217?v=4)|![최동현의 프로필 사진](https://avatars.githubusercontent.com/u/102843694?v=4)|![홍성욱의 프로필 사진](https://avatars.githubusercontent.com/u/86929961?v=4)|
 
 ---
+## 🌿 브랜치 전략
+`git-flow` 방식사용! → ~~fork 뜨기 짝짝~~
 
+## 💬 커밋 컨벤션 (Commit Convention)
+> ex) `[chore] 파일경로, 로그아웃 레이아웃 깨짐 수정 #84`
+
+#### [type] 종류
+
+* `feat` : 새로운 기능 추가
+* `fix` : 버그 수정
+* `test` : 테스트 코드 작성 및 수정
+* `design` : 컴포넌트 스타일 및 테마 변경 등의 수정 사항
+* `chore` : 화면 및 로직의 변화가 없는 작업(ex: 파일 구조 변경, 리팩토링)
+* `setting` : Eslint, dependency, config 파일 등의 수정 사항
+* `docs` : README 파일 수정
+
+## ⚠ 코딩 컨벤션 (Coding Convention) 
+1. EsLint → 재원멘토쌤께 받앗던 eslint 파일 사용
+2. Prettier → 프리티어 화이팅!
+
+### 📛 Naming Convention
+✅ 이름을 통해 쓰임새를 알 수 있도록 작명할 것 (20자 미만, 직관적)  
+✅ 이름의 맨 앞이나 맨 뒤에 언더바(_)를 사용하지 않을 것
+  * 변수, 함수, 인스턴스 → `camelCase`(카멜 케이스)
+  * 클래스, 생성자명 → `PascalCase`(파스칼 케이스)
+  * 상수 → `SCREAM_SNAKE_CASE` (스크림 스네이크 케이스) (모두 대문자로 표기하고 단어 사이에 (_) 사용 ex) SCREAM_SNAKE_CASE_EXAMPLE)
+
+✅ `Page`, `Component` → `PascalCase`(파스칼 케이스)  
+✅ img → `kebab-case`(케밥 케이스)
+
+## 💭 코드 리뷰 & 머지조건
+> 같은 페이지를 맡은 사람이!! : <u>***<페.어.프.로.그.래.밍>***</u>  
+한 페이지를 혼자 맡은 경우, assignee를 지명 혹은 모두에게 <u>***PR리뷰 요청***</u> 
 ## ✨담당 기능 및 페이지
 아토믹한, 공통 컴포넌트: 인풋타입 체크박스, 인풋, 수량 카운터, 뱃지, 슬라이드 컨텐츠, 버튼 + 정렬(추천순, 최근 등록순), 데이터의 총 개수
 
