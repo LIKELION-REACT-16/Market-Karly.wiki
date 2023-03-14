@@ -38,7 +38,8 @@
   * 상수 → `SCREAM_SNAKE_CASE` (스크림 스네이크 케이스) (모두 대문자로 표기하고 단어 사이에 (_) 사용 ex) SCREAM_SNAKE_CASE_EXAMPLE)
 
 ✅ `Page`, `Component` → `PascalCase`(파스칼 케이스)  
-✅ img → `kebab-case`(케밥 케이스)
+✅ img → `kebab-case`(케밥 케이스)  
+✅ 스타일 파일 → `componentName.module.scss` 으로 파일명 작성
 
 ## 💭 코드 리뷰 & 머지조건
 > 같은 페이지를 맡은 사람이!! : <u>***<페.어.프.로.그.래.밍>***</u>  
