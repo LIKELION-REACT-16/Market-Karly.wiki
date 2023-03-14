@@ -39,7 +39,9 @@
 
 ✅ `Page`, `Component` → `PascalCase`(파스칼 케이스)  
 ✅ img → `kebab-case`(케밥 케이스)  
-✅ 스타일 파일 → `componentName.module.scss` 으로 파일명 작성
+✅ 스타일 파일 → `componentName.module.scss` 으로 파일명 작성  
+![mixin 사용방법](https://user-images.githubusercontent.com/83333217/224926919-e7c33847-89f5-4644-bb6e-a4f1fae80724.png)
+
 
 ## 💭 코드 리뷰 & 머지조건
 > 같은 페이지를 맡은 사람이!! : <u>***<페.어.프.로.그.래.밍>***</u>  
