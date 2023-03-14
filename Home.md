@@ -9,6 +9,20 @@
 |---|---|---|---|---|---|
 |![노지원의 프로필 사진](https://avatars.githubusercontent.com/u/50227723?v=4)|![변진상의 프로필 사진](https://avatars.githubusercontent.com/u/54176384?v=4)|![신정명의 프로필 사진](https://avatars.githubusercontent.com/u/101976106?v=4)|![신정민의 프로필 사진](https://avatars.githubusercontent.com/u/83333217?v=4)|![최동현의 프로필 사진](https://avatars.githubusercontent.com/u/102843694?v=4)|![홍성욱의 프로필 사진](https://avatars.githubusercontent.com/u/86929961?v=4)|
 
+---
+
+## ✨담당 기능 및 페이지
+아토믹한, 공통 컴포넌트: 인풋타입 체크박스, 인풋, 수량 카운터, 뱃지, 슬라이드 컨텐츠, 버튼 + 정렬(추천순, 최근 등록순), 데이터의 총 개수
+
+☄️ 컴포넌트 종류
+체크박스 인풋 : @지원님
+텍스트 입력 인풋 : @정명님
+수량 카운터 : @진상님
+뱃지 : @정민님
+썸네일 : @정민님
+버튼(Primary, Secondary) : @성욱님
+데이터 개수 및 정렬 컴포넌트 : @정민님
+
 ## Daily Scrum (데일리 스크럼)
 
 #### March
