@@ -9,7 +9,15 @@
 * ~~파이어베이스를 사용할 때: 계정 정보 파일 관리법~~ 👉 각자의 키값을 받아서 사용!
 
 * 파이어베이스 사용이 어려울 때의 대체안
-  1. `json server` : user.json 파일, product.json 파일 혹은 data.json 파일에 { users:[ ], products:[ ], reviews:[ ], inquiry:[ ] }
+  1. `json server` : `user.json` 파일, `product.json` 파일 혹은 `data.json` 파일에
+  ```json
+  {
+    users:[ ],
+    products:[ ],
+    reviews:[ ],
+    inquiry:[ ]
+  }
+  ```  
   2. 개별 컴포넌트 파일에서 state로 관리
 
 * ❓ 궁금증
