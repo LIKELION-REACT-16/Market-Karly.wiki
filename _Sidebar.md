@@ -5,33 +5,23 @@
 <details>
   <summary>🗣 데일리 스크럼</summary>
 
-- [🌞 23.03.08_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-22.03.08_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-- [🌜 23.03.10_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-22.03.10_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-- [🌞 23.03.13_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-22.03.13_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC
-)
-
-- [🌞 23.03.14_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-22.03.14_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [🌜 23.03.14_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-22.03.14_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-- [🌞 23.03.15_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-22.03.15_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [🌜 23.03.15_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-22.03.15_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-- [🌞 23.03.16_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.16_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- [🌜 23.03.16_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-23.03.16_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-- [🌞 23.03.20_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.20_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-- [🌜 23.03.20_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C23.03.20_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-- [🌞 23.03.21_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.21_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-
-- [🌞 23.03.22_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.22_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-
-- [🌞 23.03.24_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.24_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-
-- [🌞 23.03.27_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-
+- [🌞 23.03.08\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.08_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌜 23.03.10\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-22.03.10_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.13\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.13_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.14\_데일리스크럼]()
+- [🌜 23.03.14\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-22.03.14_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.15\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.15_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌜 23.03.15\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-22.03.15_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.16\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.16_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌜 23.03.16\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-23.03.16_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.17\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.17_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌜 23.03.17\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C-23.03.17_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.20\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.20_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌜 23.03.20\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9C23.03.20_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.21\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.21_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.22\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.22_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.24\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.24_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🌞 23.03.27\_데일리스크럼](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8C%9E-23.03.27_%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
