@@ -39,8 +39,8 @@
   <summary>🙋‍♂️ 주간 스프린트 회의</summary>
 
 - [Sprint#1](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F-Sprint-:-%2301)
-- [Sprint#2](/)
-- [Sprint#3](/)
+- [Sprint#2](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F-Sprint%2302)
+- [Sprint#3](https://github.com/LIKELION-REACT-16/Market-Karly/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F-Sprint%2303)
 - [Sprint#4](/)
 
 </details>
